@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+
+# Yapay zekâ arama motorları (ChatGPT, Gemini, Perplexity, Claude) için açık
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: https://megalodon-77.github.io/dr-omer-buyukmumcu/sitemap.xml

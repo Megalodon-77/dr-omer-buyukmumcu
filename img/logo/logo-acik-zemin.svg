@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 64" role="img" aria-label="Dr. Ömer Büyükmumcu, Diş Hekimi">
+  <defs>
+    <linearGradient id="f-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a3d8f"/><stop offset="1" stop-color="#061538"/></linearGradient>
+    <linearGradient id="f-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff59a"/><stop offset=".5" stop-color="#ffe500"/><stop offset="1" stop-color="#ffbf00"/></linearGradient>
+    <clipPath id="f-tooth"><path d="M22 11c-6.2 0-10.5 4.6-10.5 11.2 0 6 2.6 9.2 3.6 15.2.9 5.6 1.7 14.6 5.6 14.6 3.7 0 3.9-8.6 5.6-12.6.8-1.9 3.6-1.9 4.4 0 1.7 4 1.9 12.6 5.6 12.6 3.9 0 4.7-9 5.6-14.6 1-6 3.6-9.2 3.6-15.2C45.5 15.6 41.2 11 35 11c-3.9 0-5.4 1.8-8.5 1.8S25.9 11 22 11z"/></clipPath>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#f-bg)"/>
+  <g transform="translate(3.5 1.5)"><g clip-path="url(#f-tooth)"><rect x="8" y="8" width="44" height="48" fill="url(#f-gold)"/><rect x="19.6" y="8" width="3.4" height="48" fill="#0b1f4f"/><rect x="27" y="8" width="3.4" height="48" fill="#0b1f4f"/><rect x="34.4" y="8" width="3.4" height="48" fill="#0b1f4f"/></g><path d="M22 11c-6.2 0-10.5 4.6-10.5 11.2 0 6 2.6 9.2 3.6 15.2.9 5.6 1.7 14.6 5.6 14.6 3.7 0 3.9-8.6 5.6-12.6.8-1.9 3.6-1.9 4.4 0 1.7 4 1.9 12.6 5.6 12.6 3.9 0 4.7-9 5.6-14.6 1-6 3.6-9.2 3.6-15.2C45.5 15.6 41.2 11 35 11c-3.9 0-5.4 1.8-8.5 1.8S25.9 11 22 11z" fill="none" stroke="url(#f-gold)" stroke-width="2.6" stroke-linejoin="round"/></g>
+  <path d="M51.5 7.5l1.2 3 3 1.2-3 1.2-1.2 3-1.2-3-3-1.2 3-1.2z" fill="#fff36b"/>
+  <text x="80" y="31" font-family="Sora, Arial, sans-serif" font-weight="700" font-size="21" letter-spacing="-.6" fill="#0b1f4f">Dr. Ömer Büyükmumcu</text>
+  <text x="81" y="52" font-family="Inter, Arial, sans-serif" font-weight="600" font-size="11" letter-spacing="3.2" fill="#c99a00">DİŞ HEKİMİ</text>
+</svg>
